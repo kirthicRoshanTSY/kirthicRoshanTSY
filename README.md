@@ -56,72 +56,13 @@
 
 | Project | Description | Tech |
 | --- | --- | --- |
-| Player Auction Simulator | A Python console project that collects player details and randomly selects an IPL-style team with an auction price. | Python |
+| [Player Auction Simulator](https://github.com/kirthicRoshanTSY/player-auction-simulator) | A Python console project that collects player details and randomly selects an IPL-style team with an auction price. | Python |
 
 ### Player Auction Simulator
 
-```python
-import random
+This beginner-friendly Python project simulates a cricket player auction. It collects player details, displays the player profile, randomly chooses an IPL-style team, and generates a final auction price.
 
-print("\t     PLAYER AUCTION ")
-print()
-
-
-class Auction:
-    def __init__(self):
-        self.name = ""
-        self.age = ""
-        self.nation = ""
-        self.role = ""
-        self.price = ""
-        self.best_innings = ""
-
-    def get_name(self):
-        self.name = input("Enter your name:")
-
-    def get_age(self):
-        self.age = input("Enter your age:")
-
-    def get_nation(self):
-        self.nation = input("Enter your country name:")
-
-    def get_role(self):
-        self.role = input("Enter your role:")
-
-    def get_price(self):
-        self.price = input("Enter your base price:")
-
-    def get_high_score(self):
-        self.best_innings = input("Enter your best innings:")
-
-    def disp_player_data(self):
-        print("\tPLAYER INFO..")
-        print()
-        print(f"\tName:{self.name}")
-        print(f"\tNation:{self.nation}")
-        print(f"\tAge:{self.age}")
-        print(f"\tRole:{self.role}")
-        print(f"\thigh score:{self.best_innings}")
-        print(f"\tBase price:{self.price}")
-
-
-def sold():
-    teams = ["MI", "CSK", "RCB", "GT", "SRH", "PBKS", "DC", "KKR", "LSG", "RR"]
-    picked = random.choice(teams)
-    price3 = random.randint(45, 90)
-    print(f"you are picked by {picked} team at {price3} laks")
-
-
-a = Auction()
-a.get_name()
-a.get_age()
-a.get_nation()
-a.get_role()
-a.get_high_score()
-a.get_price()
-a.disp_player_data()
-sold()
-```
+Repository: [player-auction-simulator](https://github.com/kirthicRoshanTSY/player-auction-simulator)
 
 ---
 
