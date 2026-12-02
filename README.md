@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/kirthick-roshan-profile.png" alt="Kirthick Roshan profile photo" width="220" style="border-radius: 50%;" />
 
-  <h1>Hi, I'm Kirthick Roshan</h1>
+  <h1>Hi, I'm Kirthic Roshan</h1>
   <h3>12th Standard Computer Science Student | C, C++ & Python Learner</h3>
 
   <p>
